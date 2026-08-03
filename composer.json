@@ -1,0 +1,37 @@
+{
+    "name": "portfolio/resumable-content-migration",
+    "description": "A resumable, idempotent WordPress content migration command.",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "php-stubs/wordpress-stubs": "^6.7",
+        "php-stubs/wp-cli-stubs": "^2.12",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Portfolio\\ContentMigration\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Portfolio\\ContentMigration\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --memory-limit=512M",
+        "check": [
+            "@test",
+            "@analyse"
+        ]
+    },
+    "config": {
+        "allow-plugins": false,
+        "sort-packages": true
+    }
+}

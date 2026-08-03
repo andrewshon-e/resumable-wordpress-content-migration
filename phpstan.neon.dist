@@ -1,0 +1,13 @@
+parameters:
+    phpVersion: 80200
+    level: max
+    paths:
+        - src
+        - tests
+    scanFiles:
+        - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+        - vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php
+    bootstrapFiles:
+        - tests/phpstan-bootstrap.php
+    tmpDir: .phpstan.cache
+    treatPhpDocTypesAsCertain: false

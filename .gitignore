@@ -1,0 +1,6 @@
+/vendor/
+/.tools/
+/.phpunit.cache/
+/.phpunit.result.cache
+/.phpstan.cache/
+/*.checkpoint.json
